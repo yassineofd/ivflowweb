@@ -1,0 +1,71 @@
+<!--meta
+{
+  "route": "/calculator/",
+  "nav": "calculator",
+  "crumb": "IV drip rate calculator",
+  "h1": "IV Drip Rate Calculator",
+  "title": "IV Drip Rate Calculator: ml/hour and Drops/min | IV Flow",
+  "description": "Free IV drip rate calculator. Enter volume, duration and tubing drop factor to get ml/hour, drops per minute and the drop interval. Runs in your browser.",
+  "og": "og-calculator.png",
+  "ogAlt": "IV Drip Rate Calculator from IV Flow",
+  "schema": ["webapp"],
+  "calculator": true,
+  "priority": 0.9
+}
+-->
+<div class="page-head">
+  <div class="wrap">
+    {{breadcrumb}}
+    <h1>IV Drip Rate Calculator</h1>
+    <p class="lead">Work out the infusion flow rate in ml/hour, the drip rate in drops per minute and the time between drops from the volume, the duration and the tubing drop factor.</p>
+  </div>
+</div>
+
+<section class="section" aria-label="Calculator">
+  <div class="wrap">
+    {{calculator}}
+    <p class="notice notice--warn"><strong>Check before you use a result.</strong> The calculator does not know which tubing you are using: the drop factor must be the one printed on the administration set package. A qualified healthcare professional must check the calculated rate. IV Flow is a calculation aid and does not measure or control an infusion. <a href="/medical-disclaimer/">Medical disclaimer</a></p>
+    <p class="notice"><strong>Private by design.</strong> The calculation runs in your browser. The values you enter are not sent to a server, not saved in cookies or local storage, and not added to the page address. Once this page has loaded you can keep using it without a connection.</p>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="formulas-h">
+  <div class="wrap">
+    <div class="prose">
+      <h2 id="formulas-h">The formulas behind the calculator</h2>
+      <p>These are the same three formulas the IV Flow Android app uses. They are explained step by step, with worked examples, in the <a href="/iv-drip-rate-guide/">IV drip rate guide</a>.</p>
+      <div class="formula">Flow rate (ml/hour) = volume (ml) ÷ duration (hours)</div>
+      <div class="formula">Drops per minute = volume (ml) × drop factor (drops/ml) ÷ duration (minutes)</div>
+      <div class="formula">Interval between drops (seconds) = 60 ÷ drops per minute<small>Calculated from the unrounded drops per minute, so it is not affected by rounding.</small></div>
+      <div class="example">
+        <h3>Example</h3>
+        <p>500 ml over 4 hours with a 20 drops/ml set.</p>
+        <p>Flow rate: 500 ÷ 4 = <strong>125 ml/hour</strong>.</p>
+        <p>Drops per minute: 500 × 20 ÷ 240 = 41.67, shown as <strong>42 drops/minute</strong>.</p>
+        <p>Interval: 60 ÷ 41.67 = <strong>1.44 seconds</strong> between drops.</p>
+      </div>
+      <p class="muted">Only the displayed values are rounded. The interval of 1.44 s comes from 41.67 drops per minute. Dividing 60 by the rounded 42 would give 1.43 s, which would be slightly less accurate, so IV Flow does not do that.</p>
+
+      <h2>Choosing the tubing drop factor</h2>
+      <p>The drop factor is the number of drops that make up one millilitre. It is a property of the <strong>administration set</strong>, so it is printed on the set's package. It does not depend on the fluid in the bag.</p>
+      <ul>
+        <li><strong>10, 15 and 20 drops/ml:</strong> macrodrip sets, which produce larger drops.</li>
+        <li><strong>60 drops/ml:</strong> microdrip sets, which produce very small drops. With a 60 drops/ml set, drops per minute equals ml per hour.</li>
+        <li><strong>Custom:</strong> if your set shows another value, enter that whole number (1 to 100).</li>
+      </ul>
+
+      <h2>What the calculator accepts</h2>
+      <ul>
+        <li>Volume: more than 0 and up to 10000 ml, with up to 2 decimals. Use <code>.</code> or <code>,</code> as the decimal mark. <code>1,000</code> is rejected on purpose so that a thousands separator is never read as 1 ml.</li>
+        <li>Duration: 0 to 168 hours and 0 to 59 minutes, and the total must be more than 0.</li>
+        <li>Drop factor: a whole number from 1 to 100.</li>
+      </ul>
+      <p>Very fast rates (above 200 drops per minute) and very slow rates (below 1 drop per minute) are calculated, but flagged, because they are hard to verify by counting.</p>
+
+      <h2>Want it on your phone?</h2>
+      <p>The IV Flow Android app adds a visual drip simulation with vibration and sound, a stopwatch and countdown, an Infusion Manager with reminders, and a local history, and it works fully offline.</p>
+      <div class="cta-row">{{playButton}}<a class="btn btn--secondary" href="/faq/">Read the FAQ</a></div>
+      {{pendingNote}}
+    </div>
+  </div>
+</section>

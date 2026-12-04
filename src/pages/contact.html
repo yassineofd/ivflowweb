@@ -1,0 +1,47 @@
+<!--meta
+{
+  "route": "/contact/",
+  "crumb": "Contact",
+  "h1": "Contact and Support",
+  "title": "Contact and Support | IV Flow",
+  "description": "Contact the IV Flow developer by email for support, feedback or privacy questions. Please do not send patient information.",
+  "schema": [],
+  "priority": 0.4
+}
+-->
+<div class="page-head">
+  <div class="wrap">
+    {{breadcrumb}}
+    <h1>Contact and Support</h1>
+    <p class="lead">Questions, bug reports, feedback or privacy requests are welcome by email.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--2">
+      <div class="card contact-card">
+        <h2>{{icon:mail}} Email</h2>
+        <p class="email"><a href="mailto:{{email}}">{{email}}</a></p>
+        <p class="muted">This opens your email app. There is no contact form on this website, so messages are only sent when you send them from your own email account.</p>
+        <p class="notice notice--warn"><strong>Please do not include patient names, identifiers or medical details</strong> in your message.</p>
+      </div>
+      <div class="card">
+        <h2>Helpful details</h2>
+        <p class="muted">If you are reporting a problem, these help us find it faster:</p>
+        <ul class="muted">
+          <li>What you entered: volume, duration and drop factor.</li>
+          <li>What you expected, and what you saw.</li>
+          <li>For the app: your phone model, Android version and the app version.</li>
+          <li>For the website: your browser and device.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid grid--3 contact-links">
+      <div class="card feature"><h3>Google Play</h3><p>The IV Flow Android app.</p><div class="cta-row">{{playButtonSecondary}}</div>{{pendingNote}}</div>
+      <div class="card feature"><h3>Answers</h3><p>Many questions are answered in the <a href="/faq/">FAQ</a> and the <a href="/iv-drip-rate-guide/">IV drip rate guide</a>.</p></div>
+      <div class="card feature"><h3>Policies</h3><p>Read the <a href="/privacy-policy/">Privacy Policy</a>, the <a href="/medical-disclaimer/">Medical Disclaimer</a> and the <a href="/terms/">Terms of Use</a>.</p></div>
+    </div>
+  </div>
+</section>

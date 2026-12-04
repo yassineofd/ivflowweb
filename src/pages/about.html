@@ -1,0 +1,65 @@
+<!--meta
+{
+  "route": "/about/",
+  "nav": "about",
+  "crumb": "About",
+  "h1": "About IV Flow",
+  "title": "About IV Flow: A Focused IV Drip Rate Calculator App",
+  "description": "IV Flow is an Android IV drip rate calculator with a visual drip simulation, for healthcare professionals and nursing students. What it does, and what it does not.",
+  "schema": [],
+  "priority": 0.6
+}
+-->
+<div class="page-head">
+  <div class="wrap">
+    {{breadcrumb}}
+    <h1>About IV Flow</h1>
+    <p class="lead">IV Flow is an intravenous drip rate calculator with a visual drip simulation, built around one everyday task: getting from a volume and a duration to a rate you can check.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="prose">
+      <h2>What IV Flow is</h2>
+      <p>IV Flow is an Android app, with a matching online calculator on this website. Both use the same three formulas to turn the infusion volume, the planned duration and the tubing drop factor into a flow rate in ml/hour, a drip rate in drops per minute and the interval between drops.</p>
+
+      <h2>Why it is built this way</h2>
+      <p>An infusion rate calculation is short, but it is easy to get wrong when you are tired or hurried: a unit mixed up, minutes mistaken for hours, or a drop factor assumed instead of read. IV Flow is designed around that.</p>
+      <ul>
+        <li><strong>It shows its working.</strong> The online calculator can display each step, so the result can be checked rather than trusted.</li>
+        <li><strong>It asks for the drop factor.</strong> No drop factor is preselected unless you choose a default in the app settings, and every result reminds you to verify the tubing.</li>
+        <li><strong>It rejects unclear input.</strong> Empty fields, zero values and ambiguous numbers such as <code>1,000</code> are refused rather than guessed.</li>
+        <li><strong>It rounds only for display.</strong> The values behind the screen keep full precision.</li>
+      </ul>
+
+      <h2>What the app does</h2>
+      <ul>
+        <li>Calculates flow rate, drops per minute and the interval between drops.</li>
+        <li>Offers drop factors of 10, 15, 20 and 60 drops/ml, plus up to 20 custom ones.</li>
+        <li>Shows a visual drip simulation with a vibration pulse for each drop and an optional drop sound.</li>
+        <li>Includes a digital stopwatch and a countdown that can alert you in the background.</li>
+        <li>Includes an Infusion Manager that reminds you before the planned end of each infusion you set up.</li>
+        <li>Keeps a local history of your 200 most recent calculations, and offers dark, light and system themes.</li>
+        <li>Works fully offline, with no account.</li>
+      </ul>
+
+      <h2>What it does not do</h2>
+      <p>IV Flow is a calculation aid and an educational simulation. It does not measure fluid, monitor an infusion, control an infusion pump, or detect occlusion, infiltration, leakage or an empty bag. The Infusion Manager counts the time you planned; it does not know whether an infusion is really running or finished. Please read the <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+
+      <h2>Who it is for</h2>
+      <p>IV Flow is intended for nurses, nursing and medical students, other healthcare professionals, and anyone learning how infusion calculations work. It is meant to support the calculation, not the clinical decision. Orders, protocols, equipment instructions and professional judgment always come first.</p>
+
+      <h2>Who makes it</h2>
+      <p>IV Flow is developed and maintained by its developer, who can be reached through the <a href="/contact/">contact page</a>. This website makes no claim of medical certification, clinical partnership, institutional endorsement or regulatory approval, and none should be assumed.</p>
+
+      <h2>Credits</h2>
+      <p>The Manrope typeface (SIL Open Font License 1.1) is used in the app and on this website. The app's icons come from Lucide (ISC License).</p>
+
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/calculator/">Open the calculator</a>
+        <a class="btn btn--secondary" href="/faq/">Read the FAQ</a>
+      </div>
+    </div>
+  </div>
+</section>

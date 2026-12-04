@@ -1,0 +1,152 @@
+<!--meta
+{
+  "route": "/iv-drip-rate-guide/",
+  "nav": "guide",
+  "crumb": "IV drip rate guide",
+  "h1": "IV Drip Rate Guide: Formulas, Drop Factors and Worked Examples",
+  "title": "IV Drip Rate Formula and Drop Factor Guide | IV Flow",
+  "description": "Learn how to calculate IV flow rate in ml/hour and drops per minute, how tubing drop factors work, and check your method against worked examples.",
+  "og": "og-guide.png",
+  "ogAlt": "IV Drip Rate Guide from IV Flow",
+  "schema": ["article"],
+  "published": "2026-12-04",
+  "priority": 0.8
+}
+-->
+<div class="page-head">
+  <div class="wrap">
+    {{breadcrumb}}
+    <h1>IV Drip Rate Guide: Formulas, Drop Factors and Worked Examples</h1>
+    <p class="lead">How an IV drip rate is calculated, what the drop factor of a tubing set means, and how to check your own working. Written for nursing students and anyone learning infusion calculations.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <article class="prose">
+      <p class="meta">Last updated {{lastUpdated}}. Educational content, not clinical instruction. Read the <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+
+      <nav class="toc" aria-labelledby="toc-h">
+        <h2 id="toc-h">On this page</h2>
+        <ol>
+          <li><a href="#what">What is an IV drip rate?</a></li>
+          <li><a href="#ml-hour">How to calculate ml/hour</a></li>
+          <li><a href="#drops-minute">How to calculate drops/minute</a></li>
+          <li><a href="#interval">The interval between drops</a></li>
+          <li><a href="#drop-factors">Common tubing drop factors</a></li>
+          <li><a href="#examples">Worked examples</a></li>
+          <li><a href="#misunderstood">Frequently misunderstood concepts</a></li>
+          <li><a href="#safety">Safety</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="what">What is an IV drip rate?</h2>
+      <p>An intravenous (IV) infusion delivers a volume of fluid over a planned period of time. The <strong>drip rate</strong> is how fast that fluid has to run to finish on time. When the infusion runs by gravity through an administration set (tubing) with a drip chamber, the rate is usually adjusted and checked by counting drops. The terms you need are:</p>
+      <ul>
+        <li><strong>Infusion volume:</strong> the total amount to infuse, in millilitres (ml).</li>
+        <li><strong>Infusion duration:</strong> the planned time over which it should run, in hours and minutes.</li>
+        <li><strong>Flow rate:</strong> the volume delivered per hour, in ml/hour (ml/h).</li>
+        <li><strong>Drop factor:</strong> how many drops of that administration set make up 1 ml, in drops/ml. It is printed on the set's package.</li>
+        <li><strong>Drops per minute:</strong> how many drops should fall in the drip chamber each minute (gtt/min).</li>
+      </ul>
+      <p>Electronic infusion pumps are normally programmed directly in ml/hour. Drops per minute matters when an infusion is run by gravity through a drip chamber.</p>
+
+      <h2 id="ml-hour">How to calculate ml/hour</h2>
+      <p>Divide the volume by the number of hours.</p>
+      <div class="formula">Flow rate (ml/hour) = volume (ml) ÷ duration (hours)</div>
+      <p>If the duration includes minutes, convert it to hours first by dividing the minutes by 60, or work in minutes and multiply by 60 at the end: ml/hour = volume × 60 ÷ minutes.</p>
+      <div class="example">
+        <h3>Example: 500 ml over 4 hours</h3>
+        <p>500 ÷ 4 = <strong>125 ml/hour</strong>.</p>
+      </div>
+      <div class="example">
+        <h3>Example: 1000 ml over 6 hours 30 minutes</h3>
+        <p>6 h 30 min = 390 minutes. 1000 × 60 ÷ 390 = 153.846…, about <strong>153.85 ml/hour</strong>.</p>
+      </div>
+
+      <h2 id="drops-minute">How to calculate drops/minute</h2>
+      <p>Multiply the volume by the drop factor to get the total number of drops, then divide by the duration in minutes.</p>
+      <div class="formula">Drops per minute = volume (ml) × drop factor (drops/ml) ÷ duration (minutes)</div>
+      <p>The result is rarely a whole number. A person counting drops can only count whole drops, so the result is rounded to the nearest whole number for display. IV Flow keeps the full precision for every other calculation and rounds only what it shows.</p>
+      <div class="example">
+        <h3>Example: 500 ml over 4 hours, 20 drops/ml</h3>
+        <p>Duration: 4 × 60 = 240 minutes.</p>
+        <p>Total drops: 500 × 20 = 10 000.</p>
+        <p>10 000 ÷ 240 = 41.67, rounded to <strong>42 drops/minute</strong>.</p>
+      </div>
+      <p><strong>A shortcut.</strong> If you already know the flow rate, drops per minute = ml/hour × drop factor ÷ 60. For a 20 drops/ml set at 125 ml/hour: 125 × 20 ÷ 60 = 41.67. With a 60 drops/ml set the 60s cancel, so drops per minute has the same number as ml/hour.</p>
+
+      <h2 id="interval">The interval between drops</h2>
+      <p>The interval is how many seconds pass between one drop and the next. It can be easier to judge by eye than a count over a whole minute.</p>
+      <div class="formula">Interval (seconds) = 60 ÷ drops per minute<small>Use the unrounded drops per minute.</small></div>
+      <p>For the 500 ml, 4 hour, 20 drops/ml example, 60 ÷ 41.67 = <strong>1.44 seconds</strong>. If you divided by the rounded 42 you would get 1.43 seconds. The difference is small, but starting from the unrounded value is the more accurate method.</p>
+
+      <h2 id="drop-factors">Common tubing drop factors</h2>
+      <p>The drop factor is a property of the administration set, not of the fluid or the medicine. The number is printed on the set's package, and sets from different manufacturers can differ. <strong>Always read the package of the set you are using.</strong> Do not assume a factor from the type of fluid.</p>
+      <div class="table-wrap" role="region" aria-labelledby="df-cap" tabindex="0">
+        <table>
+          <caption id="df-cap">Drop factors offered by the calculator and the app</caption>
+          <thead><tr><th scope="col">Drop factor</th><th scope="col">Type</th><th scope="col">What it means</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">10 drops/ml</th><td>Macrodrip</td><td>Large drops. 10 of them make 1 ml.</td></tr>
+            <tr><th scope="row">15 drops/ml</th><td>Macrodrip</td><td>15 drops make 1 ml.</td></tr>
+            <tr><th scope="row">20 drops/ml</th><td>Macrodrip</td><td>20 drops make 1 ml.</td></tr>
+            <tr><th scope="row">60 drops/ml</th><td>Microdrip</td><td>Very small drops. 60 of them make 1 ml, so drops per minute equals ml/hour.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Macrodrip</strong> sets deliver larger drops, so fewer drops are needed per millilitre. <strong>Microdrip</strong> sets deliver much smaller drops and are often used where small volumes or slow, precise rates are needed. Whichever you have, the set itself tells you its factor. Other values exist, which is why IV Flow also accepts a custom factor from 1 to 100.</p>
+
+      <h2 id="examples">Worked examples</h2>
+      <p>The numbers below are arbitrary practice values chosen to show the method. They are not recommendations for any treatment. Try any of them in the <a href="/calculator/">calculator</a> to check your working.</p>
+      <div class="table-wrap" role="region" aria-labelledby="ex-cap" tabindex="0">
+        <table>
+          <caption id="ex-cap">Six worked examples</caption>
+          <thead>
+            <tr><th scope="col">Volume</th><th scope="col">Duration</th><th scope="col">Drop factor</th><th scope="col">Flow rate</th><th scope="col">Drops/min (exact, then shown)</th><th scope="col">Interval</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">500 ml</th><td>4 h</td><td>20</td><td>125 ml/h</td><td>41.67, so 42</td><td>1.44 s</td></tr>
+            <tr><th scope="row">1000 ml</th><td>8 h</td><td>15</td><td>125 ml/h</td><td>31.25, so 31</td><td>1.92 s</td></tr>
+            <tr><th scope="row">250 ml</th><td>2 h</td><td>10</td><td>125 ml/h</td><td>20.83, so 21</td><td>2.88 s</td></tr>
+            <tr><th scope="row">100 ml</th><td>30 min</td><td>60</td><td>200 ml/h</td><td>200, so 200</td><td>0.30 s</td></tr>
+            <tr><th scope="row">1000 ml</th><td>6 h 30 min</td><td>20</td><td>153.85 ml/h</td><td>51.28, so 51</td><td>1.17 s</td></tr>
+            <tr><th scope="row">120 ml</th><td>1 h</td><td>20</td><td>120 ml/h</td><td>40, so 40</td><td>1.50 s</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="example">
+        <h3>Working: 1000 ml over 8 hours with a 15 drops/ml set</h3>
+        <p>Flow rate: 1000 ÷ 8 = 125 ml/hour.</p>
+        <p>Duration in minutes: 8 × 60 = 480. Drops per minute: 1000 × 15 ÷ 480 = 31.25, so 31.</p>
+        <p>Interval: 60 ÷ 31.25 = 1.92 seconds.</p>
+      </div>
+      <div class="example">
+        <h3>Working: 100 ml over 30 minutes with a 60 drops/ml set</h3>
+        <p>Flow rate: 100 × 60 ÷ 30 = 200 ml/hour.</p>
+        <p>Drops per minute: 100 × 60 ÷ 30 = 200, the same number, because the drop factor is 60.</p>
+        <p>Interval: 60 ÷ 200 = 0.30 seconds. A drip this fast is hard to count by eye, so re-check the entries and the tubing.</p>
+      </div>
+      <p>Notice that three of the examples above run at the same 125 ml/hour but need different drops per minute, because their tubing is different. That is the reason the drop factor matters.</p>
+
+      <h2 id="misunderstood">Frequently misunderstood concepts</h2>
+      <h3>ml/hour is not drops/minute</h3>
+      <p>ml/hour is a volume per hour. Drops per minute is a count of drops. They are linked only through the drop factor of the set: the same 125 ml/hour is 42 drops/minute with a 20 drops/ml set and 125 drops/minute with a 60 drops/ml set.</p>
+      <h3>The drop factor does not come from the fluid</h3>
+      <p>It is a property of the administration set. A bag of any fluid can be run through sets with different factors.</p>
+      <h3>A calculated rate is a target, not a measurement</h3>
+      <p>A calculation tells you what the rate <em>should</em> be. It does not tell you what is happening. Real flow changes with the height of the bag, the position of the patient's arm, kinked or blocked tubing, the state of the cannula and the clamp setting. An infusion has to be observed, and the rate adjusted and checked, by a person.</p>
+      <h3>A simulation is not monitoring</h3>
+      <p>The drip simulation in IV Flow shows what the calculated rate would look like. It does not represent fluid delivered to a patient and cannot detect occlusion, infiltration, leakage or an empty bag.</p>
+
+      <h2 id="safety">Safety</h2>
+      <div class="notice notice--warn">
+        <p><strong>This guide is for learning.</strong> Clinical orders, institutional protocols, equipment instructions and professional judgment always take priority. Verify the drop factor on the tubing package, have every calculated rate checked by a qualified healthcare professional, and keep observing the patient and the infusion directly. Read the full <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/calculator/">Open the calculator</a>
+        <a class="btn btn--secondary" href="/faq/">Frequently asked questions</a>
+      </div>
+    </article>
+  </div>
+</section>

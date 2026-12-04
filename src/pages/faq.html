@@ -1,0 +1,120 @@
+<!--meta
+{
+  "route": "/faq/",
+  "nav": "faq",
+  "crumb": "FAQ",
+  "h1": "Frequently Asked Questions",
+  "title": "IV Flow FAQ: Drip Rates, Drop Factors and the App",
+  "description": "Answers about calculating drops per minute, ml/hour versus drops/minute, tubing drop factors, and what the IV Flow app does and does not do.",
+  "schema": [],
+  "priority": 0.7
+}
+-->
+<div class="page-head">
+  <div class="wrap">
+    {{breadcrumb}}
+    <h1>Frequently Asked Questions</h1>
+    <p class="lead">Short answers about IV drip rates and about IV Flow. For the full explanations, see the <a href="/iv-drip-rate-guide/">IV drip rate guide</a>.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="faq">
+
+      <details>
+        <summary>What is IV Flow?</summary>
+        <div class="answer">
+          <p>IV Flow is an Android app that calculates intravenous drip rates and shows a synchronized visual drip simulation. It also includes a digital timer and an Infusion Manager that reminds you before a planned infusion duration ends. This website offers the same calculation online. It is a calculation aid and educational tool for healthcare professionals and nursing students.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I calculate drops per minute?</summary>
+        <div class="answer">
+          <p>Multiply the volume in ml by the drop factor in drops/ml, then divide by the duration in minutes.</p>
+          <p>Example: 500 ml over 4 hours with a 20 drops/ml set is 500 × 20 ÷ 240 minutes = 41.67, so about 42 drops per minute. The <a href="/calculator/">calculator</a> does this for you and shows the working.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What is the difference between ml/hour and drops/minute?</summary>
+        <div class="answer">
+          <p>ml/hour is a volume of fluid per hour. Drops/minute is a count of drops in the drip chamber each minute. They are connected only by the drop factor of the tubing. The same 125 ml/hour is about 42 drops/minute with a 20 drops/ml set, and 125 drops/minute with a 60 drops/ml set.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What is a tubing drop factor?</summary>
+        <div class="answer">
+          <p>The drop factor is the number of drops that make up 1 ml, for a given administration set. It is a property of the tubing, not of the fluid, and it is printed on the set's package. Common values are 10, 15 and 20 drops/ml for macrodrip sets and 60 drops/ml for microdrip sets.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I choose the correct drop factor?</summary>
+        <div class="answer">
+          <p>You do not choose it from the fluid or the treatment. Read it on the package of the administration set you are using and enter that value. IV Flow offers 10, 15, 20 and 60 drops/ml presets and lets you enter a custom whole number from 1 to 100 if your set shows something else. If you cannot find the value, check with the set's manufacturer, your pharmacy or your institution's equipment instructions.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does IV Flow monitor a real infusion?</summary>
+        <div class="answer">
+          <p>No. IV Flow does not measure fluid, monitor an infusion, control an infusion pump, or detect occlusion, infiltration, leakage or an empty bag. The Infusion Manager counts the duration you planned and reminds you to check; it does not know whether an infusion is running or finished, and a reminder can be late or missing. Keep observing the patient and the equipment directly.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does the visual simulation represent actual fluid delivery?</summary>
+        <div class="answer">
+          <p>No. The animated drops, sound and vibration show what the calculated rate would look like. They are not measured from any real infusion, and the simulated drop count is not a volume delivered to a patient. Do not rely on them to monitor anyone.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does the calculator work offline?</summary>
+        <div class="answer">
+          <p><strong>The Android app</strong> works fully offline. Its release build does not request the internet permission, so it cannot connect to the internet.</p>
+          <p><strong>The website calculator</strong> runs entirely in your browser. Once this page has loaded it needs no connection to calculate, but the page itself has to be loaded first, and this website does not install itself for offline use.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does IV Flow require an account?</summary>
+        <div class="answer">
+          <p>No. Neither the app nor the website needs an account, a sign-up or a login. See the <a href="/privacy-policy/">Privacy Policy</a> for what is stored on your device.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does IV Flow store patient information?</summary>
+        <div class="answer">
+          <p>It is not designed to. The calculator needs only a volume, a duration and a drop factor. In the app's Infusion Manager you can optionally add a bed number, a patient label and notes; these stay on your device, may appear in reminder notifications, and are best kept to a bed number or initials. Please do not enter full names or medical details.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Why does the interval show 1.44 seconds instead of 1.43?</summary>
+        <div class="answer">
+          <p>The interval is calculated from the unrounded drip rate. For 500 ml over 4 hours at 20 drops/ml, the exact rate is 41.67 drops/minute, and 60 ÷ 41.67 = 1.44 seconds. Dividing 60 by the rounded 42 drops/minute gives 1.43 seconds, which is slightly less accurate. IV Flow rounds only the values it displays.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is IV Flow intended for professional medical use?</summary>
+        <div class="answer">
+          <p>IV Flow is intended for healthcare professionals and nursing students as a calculation aid and an educational simulation. It is not a replacement for an infusion pump, for clinical judgment or for your institution's protocols. A qualified healthcare professional must check every calculated rate before it is used. Read the <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How can I contact the developer?</summary>
+        <div class="answer">
+          <p>Email <a href="mailto:{{email}}">{{email}}</a>, or visit the <a href="/contact/">contact page</a>. Please do not include patient information in your message.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>

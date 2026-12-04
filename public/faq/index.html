@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IV Flow FAQ: Drip Rates, Drop Factors and the App</title>
+<meta name="description" content="Answers about calculating drops per minute, ml/hour versus drops/minute, tubing drop factors, and what the IV Flow app does and does not do.">
+<link rel="canonical" href="https://www.example.com/faq/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#071426">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="IV Flow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IV Flow FAQ: Drip Rates, Drop Factors and the App">
+<meta property="og:description" content="Answers about calculating drops per minute, ml/hour versus drops/minute, tubing drop factors, and what the IV Flow app does and does not do.">
+<meta property="og:url" content="https://www.example.com/faq/">
+<meta property="og:image" content="https://www.example.com/assets/img/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IV Flow app icon beside the headline: Calculate IV drip rates with confidence">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IV Flow FAQ: Drip Rates, Drop Factors and the App">
+<meta name="twitter:description" content="Answers about calculating drops per minute, ml/hour versus drops/minute, tubing drop factors, and what the IV Flow app does and does not do.">
+<meta name="twitter:image" content="https://www.example.com/assets/img/og-home.png">
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.example.com/#website","url":"https://www.example.com/","name":"IV Flow","inLanguage":"en"},{"@type":"WebPage","@id":"https://www.example.com/faq/#webpage","url":"https://www.example.com/faq/","name":"IV Flow FAQ: Drip Rates, Drop Factors and the App","description":"Answers about calculating drops per minute, ml/hour versus drops/minute, tubing drop factors, and what the IV Flow app does and does not do.","isPartOf":{"@id":"https://www.example.com/#website"},"inLanguage":"en","dateModified":"2026-12-04"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.example.com/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://www.example.com/faq/"}]}]}</script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap site-header__bar">
+    <a class="brand" href="/" aria-label="IV Flow, home"><svg class="a-logo " width="38" height="38" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg38t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg38d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg38t)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg38d)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><span class="brand__text"><b>IV</b> Flow</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/calculator/">Calculator</a></li><li><a href="/iv-drip-rate-guide/">Guide</a></li><li><a href="/about/">About</a></li><li><a href="/faq/" aria-current="page">FAQ</a></li></ul></nav>
+    <a class="btn btn--primary btn--small" href="/#download">Download</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<div class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">FAQ</li></ol></nav>
+    <h1>Frequently Asked Questions</h1>
+    <p class="lead">Short answers about IV drip rates and about IV Flow. For the full explanations, see the <a href="/iv-drip-rate-guide/">IV drip rate guide</a>.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="faq">
+
+      <details>
+        <summary>What is IV Flow?</summary>
+        <div class="answer">
+          <p>IV Flow is an Android app that calculates intravenous drip rates and shows a synchronized visual drip simulation. It also includes a digital timer and an Infusion Manager that reminds you before a planned infusion duration ends. This website offers the same calculation online. It is a calculation aid and educational tool for healthcare professionals and nursing students.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I calculate drops per minute?</summary>
+        <div class="answer">
+          <p>Multiply the volume in ml by the drop factor in drops/ml, then divide by the duration in minutes.</p>
+          <p>Example: 500 ml over 4 hours with a 20 drops/ml set is 500 × 20 ÷ 240 minutes = 41.67, so about 42 drops per minute. The <a href="/calculator/">calculator</a> does this for you and shows the working.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What is the difference between ml/hour and drops/minute?</summary>
+        <div class="answer">
+          <p>ml/hour is a volume of fluid per hour. Drops/minute is a count of drops in the drip chamber each minute. They are connected only by the drop factor of the tubing. The same 125 ml/hour is about 42 drops/minute with a 20 drops/ml set, and 125 drops/minute with a 60 drops/ml set.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What is a tubing drop factor?</summary>
+        <div class="answer">
+          <p>The drop factor is the number of drops that make up 1 ml, for a given administration set. It is a property of the tubing, not of the fluid, and it is printed on the set's package. Common values are 10, 15 and 20 drops/ml for macrodrip sets and 60 drops/ml for microdrip sets.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I choose the correct drop factor?</summary>
+        <div class="answer">
+          <p>You do not choose it from the fluid or the treatment. Read it on the package of the administration set you are using and enter that value. IV Flow offers 10, 15, 20 and 60 drops/ml presets and lets you enter a custom whole number from 1 to 100 if your set shows something else. If you cannot find the value, check with the set's manufacturer, your pharmacy or your institution's equipment instructions.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does IV Flow monitor a real infusion?</summary>
+        <div class="answer">
+          <p>No. IV Flow does not measure fluid, monitor an infusion, control an infusion pump, or detect occlusion, infiltration, leakage or an empty bag. The Infusion Manager counts the duration you planned and reminds you to check; it does not know whether an infusion is running or finished, and a reminder can be late or missing. Keep observing the patient and the equipment directly.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does the visual simulation represent actual fluid delivery?</summary>
+        <div class="answer">
+          <p>No. The animated drops, sound and vibration show what the calculated rate would look like. They are not measured from any real infusion, and the simulated drop count is not a volume delivered to a patient. Do not rely on them to monitor anyone.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does the calculator work offline?</summary>
+        <div class="answer">
+          <p><strong>The Android app</strong> works fully offline. Its release build does not request the internet permission, so it cannot connect to the internet.</p>
+          <p><strong>The website calculator</strong> runs entirely in your browser. Once this page has loaded it needs no connection to calculate, but the page itself has to be loaded first, and this website does not install itself for offline use.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does IV Flow require an account?</summary>
+        <div class="answer">
+          <p>No. Neither the app nor the website needs an account, a sign-up or a login. See the <a href="/privacy-policy/">Privacy Policy</a> for what is stored on your device.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does IV Flow store patient information?</summary>
+        <div class="answer">
+          <p>It is not designed to. The calculator needs only a volume, a duration and a drop factor. In the app's Infusion Manager you can optionally add a bed number, a patient label and notes; these stay on your device, may appear in reminder notifications, and are best kept to a bed number or initials. Please do not enter full names or medical details.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Why does the interval show 1.44 seconds instead of 1.43?</summary>
+        <div class="answer">
+          <p>The interval is calculated from the unrounded drip rate. For 500 ml over 4 hours at 20 drops/ml, the exact rate is 41.67 drops/minute, and 60 ÷ 41.67 = 1.44 seconds. Dividing 60 by the rounded 42 drops/minute gives 1.43 seconds, which is slightly less accurate. IV Flow rounds only the values it displays.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is IV Flow intended for professional medical use?</summary>
+        <div class="answer">
+          <p>IV Flow is intended for healthcare professionals and nursing students as a calculation aid and an educational simulation. It is not a replacement for an infusion pump, for clinical judgment or for your institution's protocols. A qualified healthcare professional must check every calculated rate before it is used. Read the <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How can I contact the developer?</summary>
+        <div class="answer">
+          <p>Email <a href="mailto:support@example.com">support@example.com</a>, or visit the <a href="/contact/">contact page</a>. Please do not include patient information in your message.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><svg class="a-logo is-foot" width="38" height="38" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg38xt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg38xd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg38xt)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg38xd)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><span class="brand__text"><b>IV</b> Flow</span></a>
+        <p>An IV drip rate calculator and visual drip simulation for Android.</p>
+        <span class="btn btn--pending btn--small"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg> Google Play: coming soon</span>
+      </div>
+      <div><h2>Tools</h2><ul><li><a href="/calculator/">IV drip rate calculator</a></li><li><a href="/iv-drip-rate-guide/">IV drip rate guide</a></li></ul></div><div><h2>IV Flow</h2><ul><li><a href="/about/">About IV Flow</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></div><div><h2>Legal</h2><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/medical-disclaimer/">Medical Disclaimer</a></li><li><a href="/terms/">Terms of Use</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>IV Flow is a calculation aid and educational simulation.</strong> It does not measure, monitor or control a real infusion and cannot replace an infusion pump or a clinical assessment. Verify the tubing drop factor and have every result checked by a qualified healthcare professional. <a href="/medical-disclaimer/">Medical disclaimer</a></p>
+      <p>&copy; 2026 IV Flow. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

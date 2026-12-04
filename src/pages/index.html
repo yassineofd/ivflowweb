@@ -1,0 +1,133 @@
+<!--meta
+{
+  "route": "/",
+  "nav": "home",
+  "title": "IV Flow: IV Drip Rate Calculator for Android",
+  "description": "Calculate IV drip rates in ml/hour and drops per minute with IV Flow, an Android app with a visual drip simulation. Try the free online calculator.",
+  "og": "og-home.png",
+  "schema": ["software"],
+  "priority": 1.0
+}
+-->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="eyebrow">IV drip rate calculator for Android</span>
+      <h1>Calculate IV Drip Rates <em>with Confidence</em></h1>
+      <p class="lead">Calculate infusion flow rates in ml/hour and drops/minute with a simple, focused IV drip rate calculator.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/calculator/">Calculate Now</a>
+        <a class="btn btn--secondary" href="{{downloadHref}}">Download IV Flow</a>
+      </div>
+      <p class="hero__note">For healthcare professionals and nursing students. No account, no sign-up. A calculation aid and educational simulation, not a substitute for clinical judgment.</p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-visual__glow" aria-hidden="true"></div>
+      {{heroPhone}}
+      <div class="example-card">
+        <p class="example-card__label">Example calculation</p>
+        <ul class="example-card__inputs" aria-label="Inputs">
+          <li class="chip">500 ml</li>
+          <li class="chip">4 hours</li>
+          <li class="chip">20 drops/ml</li>
+        </ul>
+        <dl class="example-card__results">
+          <div><dt>Flow rate</dt><dd>125<small>ml/hour</small></dd></div>
+          <div class="is-key"><dt>Drip rate</dt><dd>42<small>drops/min</small></dd></div>
+          <div><dt>Interval</dt><dd>1.44<small>seconds</small></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="features-h">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Features</span>
+      <h2 id="features-h">One focused tool, built around the calculation</h2>
+      <p class="lead">IV Flow turns a volume, a duration and a tubing drop factor into the numbers you need, and shows what that rate looks like.</p>
+    </div>
+    <div class="grid grid--3">
+      <article class="card feature"><h3><span class="badge">{{icon:calc}}</span>IV drip rate calculation</h3><p>Flow rate in ml/hour, drip rate in drops/minute and the interval between drops, worked out at full precision and rounded only for display.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:factor}}</span>Common tubing drop factors</h3><p>Presets for 10, 15, 20 and 60 drops/ml, plus up to 20 custom drop factors for the administration sets you use.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:drop}}</span>Visual drip simulation</h3><p>An animated drip chamber that drops at the calculated interval, so you can see what the rate looks like before you count it.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:vibrate}}</span>Synchronized vibration</h3><p>One short pulse for every simulated drop. On by default, and it follows your phone's touch-vibration setting.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:sound}}</span>Optional drop sound</h3><p>A soft water-drop sound for each simulated drop. Off by default, and it follows the media volume.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:timer}}</span>Stopwatch and countdown</h3><p>A digital timer with laps, and a countdown that alerts you when the app is in the background.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:bell}}</span>Infusion Manager</h3><p>Plan several infusions at once and get reminders 5, 3 and 1 minute before each planned end, and at the end. It tracks planned time only.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:history}}</span>History and themes</h3><p>Your 200 most recent calculations are kept on the device. Dark, light and system themes, with a simple, focused interface.</p></article>
+      <article class="card feature"><h3><span class="badge">{{icon:phone}}</span>Works offline</h3><p>The Android app asks for no internet permission, needs no account and has no analytics. Settings and history stay on your phone.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">How it works</span>
+      <h2 id="how-h">From an order to a drip rate in three steps</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Enter the infusion volume</h3><p>Type the total volume in millilitres, for example 500 ml.</p></li>
+      <li><h3>Set the duration and drop factor</h3><p>Enter the planned duration in hours and minutes, and select the drop factor printed on the tubing package.</p></li>
+      <li><h3>Calculate and review</h3><p>Read the flow rate, the drops per minute and the interval between drops, then check them against the tubing and your orders.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="try-h" id="try">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Try it now</span>
+      <h2 id="try-h">Online IV drip rate calculator</h2>
+      <p class="lead">The same formulas as the app, running in your browser. Nothing you enter leaves this page. For the full page with guidance, see the <a href="/calculator/">dedicated calculator</a>.</p>
+    </div>
+    {{calculator}}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="app-h" id="app">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">The Android app</span>
+      <h2 id="app-h">Inside IV Flow</h2>
+      <p class="lead">Four parts of one app: calculate, watch, time and plan.</p>
+    </div>
+    {{showcase}}
+    <div class="cta-row">{{playButton}}</div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="safety-h">
+  <div class="wrap">
+    <div class="safety">
+      <div>
+        <h2 id="safety-h">{{icon:alert}} Calculation assistance, not a medical device</h2>
+        <p class="lead">IV Flow helps you calculate infusion rates and shows an educational simulation. It does not look at the patient, the tubing or the bag.</p>
+        <p><a href="/medical-disclaimer/">Read the full medical disclaimer</a></p>
+      </div>
+      <ul>
+        <li>It does not measure, monitor or control a real infusion, and it cannot replace an infusion pump.</li>
+        <li>Simulated drops, sound and vibration do not represent fluid delivered to a patient.</li>
+        <li>The drop factor belongs to the tubing, not the fluid. Check the package every time.</li>
+        <li>A qualified healthcare professional must check every calculated rate. Protocols and orders come first.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="download" aria-labelledby="final-h">
+  <div class="wrap">
+    <div class="final-cta">
+      <h2 id="final-h">Calculate Your IV Drip Rate</h2>
+      <p class="lead">Use the calculator in your browser now, or take IV Flow with you on Android.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/calculator/">Calculate Now</a>
+        {{playButtonSecondary}}
+      </div>
+      {{pendingNote}}
+    </div>
+  </div>
+</section>

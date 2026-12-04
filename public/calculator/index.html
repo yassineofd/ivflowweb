@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IV Drip Rate Calculator: ml/hour and Drops/min | IV Flow</title>
+<meta name="description" content="Free IV drip rate calculator. Enter volume, duration and tubing drop factor to get ml/hour, drops per minute and the drop interval. Runs in your browser.">
+<link rel="canonical" href="https://www.example.com/calculator/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#071426">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="IV Flow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IV Drip Rate Calculator: ml/hour and Drops/min | IV Flow">
+<meta property="og:description" content="Free IV drip rate calculator. Enter volume, duration and tubing drop factor to get ml/hour, drops per minute and the drop interval. Runs in your browser.">
+<meta property="og:url" content="https://www.example.com/calculator/">
+<meta property="og:image" content="https://www.example.com/assets/img/og-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IV Drip Rate Calculator from IV Flow">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IV Drip Rate Calculator: ml/hour and Drops/min | IV Flow">
+<meta name="twitter:description" content="Free IV drip rate calculator. Enter volume, duration and tubing drop factor to get ml/hour, drops per minute and the drop interval. Runs in your browser.">
+<meta name="twitter:image" content="https://www.example.com/assets/img/og-calculator.png">
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.example.com/#website","url":"https://www.example.com/","name":"IV Flow","inLanguage":"en"},{"@type":"WebPage","@id":"https://www.example.com/calculator/#webpage","url":"https://www.example.com/calculator/","name":"IV Drip Rate Calculator: ml/hour and Drops/min | IV Flow","description":"Free IV drip rate calculator. Enter volume, duration and tubing drop factor to get ml/hour, drops per minute and the drop interval. Runs in your browser.","isPartOf":{"@id":"https://www.example.com/#website"},"inLanguage":"en","dateModified":"2026-12-04"},{"@type":"WebApplication","@id":"https://www.example.com/calculator/#app","name":"IV Drip Rate Calculator","description":"Calculates flow rate in ml/hour, drip rate in drops per minute and the interval between drops, in the browser.","url":"https://www.example.com/calculator/","applicationCategory":"HealthApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.example.com/"},{"@type":"ListItem","position":2,"name":"IV drip rate calculator","item":"https://www.example.com/calculator/"}]}]}</script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap site-header__bar">
+    <a class="brand" href="/" aria-label="IV Flow, home"><svg class="a-logo " width="38" height="38" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg38t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg38d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg38t)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg38d)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><span class="brand__text"><b>IV</b> Flow</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/calculator/" aria-current="page">Calculator</a></li><li><a href="/iv-drip-rate-guide/">Guide</a></li><li><a href="/about/">About</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+    <a class="btn btn--primary btn--small" href="/#download">Download</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<div class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">IV drip rate calculator</li></ol></nav>
+    <h1>IV Drip Rate Calculator</h1>
+    <p class="lead">Work out the infusion flow rate in ml/hour, the drip rate in drops per minute and the time between drops from the volume, the duration and the tubing drop factor.</p>
+  </div>
+</div>
+
+<section class="section" aria-label="Calculator">
+  <div class="wrap">
+    
+<div class="calc-layout">
+  <section class="card" aria-labelledby="calc-heading">
+    <h2 id="calc-heading" class="visually-hidden">Enter the infusion details</h2>
+    <form id="calc-form" novalidate autocomplete="off">
+      <div class="field" data-field="volume">
+        <label for="calc-volume">Total volume</label>
+        <div class="input-wrap">
+          <input id="calc-volume" name="volume" type="text" inputmode="decimal" enterkeyhint="next" placeholder="500" aria-describedby="calc-volume-hint calc-volume-error">
+          <span class="unit" aria-hidden="true">ml</span>
+        </div>
+        <p class="hint" id="calc-volume-hint">Up to 10000 ml, with at most 2 decimals.</p>
+        <p class="field-error" id="calc-volume-error" hidden></p>
+      </div>
+
+      <fieldset class="field" data-field="duration">
+        <legend>Infusion duration</legend>
+        <div class="input-row">
+          <div class="input-wrap">
+            <label for="calc-hours">Hours</label>
+            <input id="calc-hours" name="hours" type="text" inputmode="numeric" enterkeyhint="next" placeholder="4" aria-describedby="calc-duration-hint calc-duration-error">
+            <span class="unit" aria-hidden="true">h</span>
+          </div>
+          <div class="input-wrap">
+            <label for="calc-minutes">Minutes</label>
+            <input id="calc-minutes" name="minutes" type="text" inputmode="numeric" enterkeyhint="done" placeholder="0" aria-describedby="calc-duration-hint calc-duration-error">
+            <span class="unit" aria-hidden="true">min</span>
+          </div>
+        </div>
+        <p class="hint" id="calc-duration-hint">Up to 168 hours. Minutes from 0 to 59. A blank field counts as 0.</p>
+        <p class="field-error" id="calc-duration-error" hidden></p>
+      </fieldset>
+
+      <fieldset class="field" data-field="drop">
+        <legend>Tubing drop factor</legend>
+        <div class="choices">
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-10" value="10">
+            <span class="choice__body"><strong>10 <span>drops/ml</span></strong><small>Macrodrip. Large drops: 10 make 1 ml.</small></span>
+          </label>
+        </div>
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-15" value="15">
+            <span class="choice__body"><strong>15 <span>drops/ml</span></strong><small>Macrodrip. 15 drops make 1 ml.</small></span>
+          </label>
+        </div>
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-20" value="20">
+            <span class="choice__body"><strong>20 <span>drops/ml</span></strong><small>Macrodrip. 20 drops make 1 ml.</small></span>
+          </label>
+        </div>
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-60" value="60">
+            <span class="choice__body"><strong>60 <span>drops/ml</span></strong><small>Microdrip. Very small drops: 60 make 1 ml.</small></span>
+          </label>
+        </div>
+          <div class="choice choice--custom">
+            <label class="choice__pick">
+              <input type="radio" name="drop" id="calc-drop-custom" value="custom">
+              <span class="choice__body"><strong>Custom</strong><small>Use the number printed on your set, from 1 to 100.</small></span>
+            </label>
+            <div class="choice__extra">
+              <div class="input-wrap">
+                <label class="visually-hidden" for="calc-drop-custom-value">Custom drop factor, in drops per ml</label>
+                <input id="calc-drop-custom-value" name="custom" type="text" inputmode="numeric" placeholder="e.g. 12" aria-describedby="calc-drop-error">
+                <span class="unit" aria-hidden="true">drops/ml</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="hint">The drop factor belongs to the administration set, not to the fluid. Always use the value printed on the tubing package in use.</p>
+        <p class="field-error" id="calc-drop-error" hidden></p>
+      </fieldset>
+
+      <div class="form-actions">
+        <button class="btn btn--primary" type="submit">Calculate</button>
+        <button class="btn btn--secondary" type="reset">Reset</button>
+      </div>
+      <p class="example-link"><button class="btn btn--ghost" type="button" id="calc-example">Try an example: 500 ml over 4 h at 20 drops/ml</button></p>
+    </form>
+    <noscript><p class="notice notice--warn">The calculator needs JavaScript, which is turned off in this browser. The formulas are on the <a href="/iv-drip-rate-guide/">guide page</a>, so you can work a rate out by hand.</p></noscript>
+  </section>
+
+  <section class="card results" aria-label="Results">
+    <div id="calc-results" aria-live="polite">
+      <div class="results__empty">
+        <strong>Your results will appear here</strong>
+        <p>Enter the volume, the duration and the tubing drop factor, then press Calculate.</p>
+        <p>Everything is calculated in this page. Nothing you type is sent, saved or shared.</p>
+      </div>
+    </div>
+  </section>
+</div>
+    <p class="notice notice--warn"><strong>Check before you use a result.</strong> The calculator does not know which tubing you are using: the drop factor must be the one printed on the administration set package. A qualified healthcare professional must check the calculated rate. IV Flow is a calculation aid and does not measure or control an infusion. <a href="/medical-disclaimer/">Medical disclaimer</a></p>
+    <p class="notice"><strong>Private by design.</strong> The calculation runs in your browser. The values you enter are not sent to a server, not saved in cookies or local storage, and not added to the page address. Once this page has loaded you can keep using it without a connection.</p>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="formulas-h">
+  <div class="wrap">
+    <div class="prose">
+      <h2 id="formulas-h">The formulas behind the calculator</h2>
+      <p>These are the same three formulas the IV Flow Android app uses. They are explained step by step, with worked examples, in the <a href="/iv-drip-rate-guide/">IV drip rate guide</a>.</p>
+      <div class="formula">Flow rate (ml/hour) = volume (ml) ÷ duration (hours)</div>
+      <div class="formula">Drops per minute = volume (ml) × drop factor (drops/ml) ÷ duration (minutes)</div>
+      <div class="formula">Interval between drops (seconds) = 60 ÷ drops per minute<small>Calculated from the unrounded drops per minute, so it is not affected by rounding.</small></div>
+      <div class="example">
+        <h3>Example</h3>
+        <p>500 ml over 4 hours with a 20 drops/ml set.</p>
+        <p>Flow rate: 500 ÷ 4 = <strong>125 ml/hour</strong>.</p>
+        <p>Drops per minute: 500 × 20 ÷ 240 = 41.67, shown as <strong>42 drops/minute</strong>.</p>
+        <p>Interval: 60 ÷ 41.67 = <strong>1.44 seconds</strong> between drops.</p>
+      </div>
+      <p class="muted">Only the displayed values are rounded. The interval of 1.44 s comes from 41.67 drops per minute. Dividing 60 by the rounded 42 would give 1.43 s, which would be slightly less accurate, so IV Flow does not do that.</p>
+
+      <h2>Choosing the tubing drop factor</h2>
+      <p>The drop factor is the number of drops that make up one millilitre. It is a property of the <strong>administration set</strong>, so it is printed on the set's package. It does not depend on the fluid in the bag.</p>
+      <ul>
+        <li><strong>10, 15 and 20 drops/ml:</strong> macrodrip sets, which produce larger drops.</li>
+        <li><strong>60 drops/ml:</strong> microdrip sets, which produce very small drops. With a 60 drops/ml set, drops per minute equals ml per hour.</li>
+        <li><strong>Custom:</strong> if your set shows another value, enter that whole number (1 to 100).</li>
+      </ul>
+
+      <h2>What the calculator accepts</h2>
+      <ul>
+        <li>Volume: more than 0 and up to 10000 ml, with up to 2 decimals. Use <code>.</code> or <code>,</code> as the decimal mark. <code>1,000</code> is rejected on purpose so that a thousands separator is never read as 1 ml.</li>
+        <li>Duration: 0 to 168 hours and 0 to 59 minutes, and the total must be more than 0.</li>
+        <li>Drop factor: a whole number from 1 to 100.</li>
+      </ul>
+      <p>Very fast rates (above 200 drops per minute) and very slow rates (below 1 drop per minute) are calculated, but flagged, because they are hard to verify by counting.</p>
+
+      <h2>Want it on your phone?</h2>
+      <p>The IV Flow Android app adds a visual drip simulation with vibration and sound, a stopwatch and countdown, an Infusion Manager with reminders, and a local history, and it works fully offline.</p>
+      <div class="cta-row"><span class="btn btn--pending"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg> Google Play: coming soon</span><a class="btn btn--secondary" href="/faq/">Read the FAQ</a></div>
+      <p class="pending-note">IV Flow is an Android app. The Google Play link will appear here once the listing is live. The online calculator works in the meantime.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><svg class="a-logo is-foot" width="38" height="38" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg38xt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg38xd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg38xt)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg38xd)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><span class="brand__text"><b>IV</b> Flow</span></a>
+        <p>An IV drip rate calculator and visual drip simulation for Android.</p>
+        <span class="btn btn--pending btn--small"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg> Google Play: coming soon</span>
+      </div>
+      <div><h2>Tools</h2><ul><li><a href="/calculator/">IV drip rate calculator</a></li><li><a href="/iv-drip-rate-guide/">IV drip rate guide</a></li></ul></div><div><h2>IV Flow</h2><ul><li><a href="/about/">About IV Flow</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></div><div><h2>Legal</h2><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/medical-disclaimer/">Medical Disclaimer</a></li><li><a href="/terms/">Terms of Use</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>IV Flow is a calculation aid and educational simulation.</strong> It does not measure, monitor or control a real infusion and cannot replace an infusion pump or a clinical assessment. Verify the tubing drop factor and have every result checked by a qualified healthcare professional. <a href="/medical-disclaimer/">Medical disclaimer</a></p>
+      <p>&copy; 2026 IV Flow. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+<script type="module" src="/assets/js/calculator.js"></script>
+</body>
+</html>

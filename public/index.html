@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IV Flow: IV Drip Rate Calculator for Android</title>
+<meta name="description" content="Calculate IV drip rates in ml/hour and drops per minute with IV Flow, an Android app with a visual drip simulation. Try the free online calculator.">
+<link rel="canonical" href="https://www.example.com/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#071426">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="IV Flow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IV Flow: IV Drip Rate Calculator for Android">
+<meta property="og:description" content="Calculate IV drip rates in ml/hour and drops per minute with IV Flow, an Android app with a visual drip simulation. Try the free online calculator.">
+<meta property="og:url" content="https://www.example.com/">
+<meta property="og:image" content="https://www.example.com/assets/img/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IV Flow app icon beside the headline: Calculate IV drip rates with confidence">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IV Flow: IV Drip Rate Calculator for Android">
+<meta name="twitter:description" content="Calculate IV drip rates in ml/hour and drops per minute with IV Flow, an Android app with a visual drip simulation. Try the free online calculator.">
+<meta name="twitter:image" content="https://www.example.com/assets/img/og-home.png">
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.example.com/#website","url":"https://www.example.com/","name":"IV Flow","inLanguage":"en"},{"@type":"WebPage","@id":"https://www.example.com/#webpage","url":"https://www.example.com/","name":"IV Flow: IV Drip Rate Calculator for Android","description":"Calculate IV drip rates in ml/hour and drops per minute with IV Flow, an Android app with a visual drip simulation. Try the free online calculator.","isPartOf":{"@id":"https://www.example.com/#website"},"inLanguage":"en","dateModified":"2026-12-04"},{"@type":"SoftwareApplication","@id":"https://www.example.com/#app","name":"IV Flow","description":"An IV drip rate calculator with a visual drip simulation, a digital timer and planned-infusion reminders. A calculation aid and educational simulation.","applicationCategory":"HealthApplication","operatingSystem":"Android","image":"https://www.example.com/assets/img/icon-512.png","softwareVersion":"1.0.0","url":"https://www.example.com/"}]}</script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap site-header__bar">
+    <a class="brand" href="/" aria-label="IV Flow, home"><svg class="a-logo " width="38" height="38" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg38t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg38d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg38t)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg38d)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><span class="brand__text"><b>IV</b> Flow</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/calculator/">Calculator</a></li><li><a href="/iv-drip-rate-guide/">Guide</a></li><li><a href="/about/">About</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+    <a class="btn btn--primary btn--small" href="/#download">Download</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="eyebrow">IV drip rate calculator for Android</span>
+      <h1>Calculate IV Drip Rates <em>with Confidence</em></h1>
+      <p class="lead">Calculate infusion flow rates in ml/hour and drops/minute with a simple, focused IV drip rate calculator.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/calculator/">Calculate Now</a>
+        <a class="btn btn--secondary" href="/#download">Download IV Flow</a>
+      </div>
+      <p class="hero__note">For healthcare professionals and nursing students. No account, no sign-up. A calculation aid and educational simulation, not a substitute for clinical judgment.</p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-visual__glow" aria-hidden="true"></div>
+      <div class="phone" aria-hidden="true"><div class="phone__screen"><div class="app is-sim"><div class="a-statusbar"><span>9:41</span><i></i></div><div class="a-body"><div class="a-bar"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b>Drip simulation</b></div>
+      <div class="a-center"><span class="a-pill a-pill--acc"><i></i>RUNNING</span></div>
+      <div class="a-chamber"><svg class="chamber" viewBox="0 0 200 360" role="presentation" focusable="false">
+  <defs>
+    <radialGradient id="hero-halo"><stop offset="0" stop-color="#13cbef" stop-opacity=".16"/><stop offset="1" stop-color="#13cbef" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hero-glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bfe9ff" stop-opacity=".14"/><stop offset=".5" stop-color="#bfe9ff" stop-opacity=".03"/><stop offset="1" stop-color="#bfe9ff" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="hero-fluid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13cbef" stop-opacity=".55"/><stop offset="1" stop-color="#00a6cc" stop-opacity=".78"/></linearGradient>
+    <linearGradient id="hero-collar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#23456b"/><stop offset=".32" stop-color="#6f8fb0"/><stop offset="1" stop-color="#23456b"/></linearGradient>
+    <linearGradient id="hero-streak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="hero-dg" cx=".32" cy=".35" r="1"><stop offset="0" stop-color="#e2fbff"/><stop offset=".45" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></radialGradient>
+    <clipPath id="hero-clip"><path d="M46 66a16 16 0 0 1 16-16h76a16 16 0 0 1 16 16v210a40 40 0 0 1-40 40H86a40 40 0 0 1-40-40z"/></clipPath>
+  </defs>
+  <ellipse cx="100" cy="190" rx="150" ry="150" fill="url(#hero-halo)"/>
+  <ellipse class="ch-shadow" cx="100" cy="330" rx="48" ry="6"/>
+  <g class="ch-tube"><rect x="95" y="0" width="10" height="34"/><rect x="95" y="332" width="10" height="28"/></g>
+  <g class="ch-collar" fill="url(#hero-collar)"><rect x="84" y="24" width="32" height="14" rx="6"/><rect x="58" y="36" width="84" height="18" rx="6"/><rect x="76" y="312" width="48" height="14" rx="6"/><rect x="88" y="325" width="24" height="11" rx="6"/></g>
+  <path d="M46 66a16 16 0 0 1 16-16h76a16 16 0 0 1 16 16v210a40 40 0 0 1-40 40H86a40 40 0 0 1-40-40z" fill="url(#hero-glass)"/>
+  <g clip-path="url(#hero-clip)">
+    <g class="ch-fluid"><path d="M46 238Q68 236.4 100 238T154 238V316H46Z" fill="url(#hero-fluid)"/><path d="M46 238Q68 236.4 100 238T154 238" fill="none" stroke="#b8f3ff" stroke-opacity=".9" stroke-width="1.8"/></g>
+    <circle class="ch-flash" cx="100" cy="238" r="26"/>
+    <ellipse class="ch-ring ch-ring--a" cx="100" cy="238" rx="53" ry="9"/>
+    <ellipse class="ch-ring ch-ring--b" cx="100" cy="238" rx="53" ry="9"/>
+    <circle class="ch-splash s1" cx="100" cy="236" r="2.4"/><circle class="ch-splash s2" cx="100" cy="236" r="2.4"/>
+    <circle class="ch-splash s3" cx="100" cy="236" r="2.4"/><circle class="ch-splash s4" cx="100" cy="236" r="2.4"/>
+  </g>
+  <path class="ch-nozzle" d="M89 54h22l-7.5 32h-7z"/>
+  <g class="ch-hang"><path d="M100 85.5C101.4 88 108 90 108 96A8 8 0 0 1 92 96C92 90 98.6 88 100 85.5Z" fill="url(#hero-dg)"/><circle cx="96.6" cy="94.8" r="1.6" fill="#fff" fill-opacity=".95"/></g>
+  <g class="ch-fall"><path d="M100 85.5C101.4 88 108 90 108 96A8 8 0 0 1 92 96C92 90 98.6 88 100 85.5Z" fill="url(#hero-dg)"/><circle cx="96.6" cy="94.8" r="1.6" fill="#fff" fill-opacity=".95"/></g>
+  <rect x="54" y="66" width="9" height="226" rx="4.5" fill="url(#hero-streak)"/>
+  <rect x="67" y="82" width="3" height="158" rx="1.5" fill="url(#hero-streak)" opacity=".55"/>
+  <rect x="141" y="72" width="4" height="214" rx="2" fill="url(#hero-streak)" opacity=".7"/>
+  <path class="ch-edge" d="M46 66a16 16 0 0 1 16-16h76a16 16 0 0 1 16 16v210a40 40 0 0 1-40 40H86a40 40 0 0 1-40-40z"/>
+</svg></div>
+      <div class="a-card a-read"><div><b class="is-acc">42</b><small>drops/min</small></div><div><b>1.44 s</b><small>between drops</small></div><div><b>20</b><small>tubing drops/ml</small></div></div>
+      <p class="a-count"><b>Simulated drops: 17</b><small>On-screen count only. Not a measure of infused volume.</small></p>
+      <div class="a-chips a-chips--c"><span class="a-chip is-on"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M4.5 8v8M2 10.5v3M19.5 8v8M22 10.5v3"/></svg>Vibration on</span><span class="a-chip"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6.5 9H3.5v6h3L11 19z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>Sound off</span></div></div><div class="a-bottom"><div class="a-row"><div class="a-btn a-btn--fill"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14"/></svg><span>PAUSE</span></div></div><div class="a-row a-row--2"><div class="a-btn a-btn--out"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg><span>STOP</span></div><div class="a-btn a-btn--out"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.4-5.7L20 8.5"/><path d="M20 4v4.5h-4.5"/></svg><span>RESET</span></div></div><div class="a-notice a-notice--warn"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.3 4 2.3 18a2 2 0 0 0 1.7 3h16a2 2 0 0 0 1.7-3L13.7 4a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.2M12 17.2h.01"/></svg><p>Simulation only. It does not measure or control a real infusion.</p></div></div></div></div></div>
+      <div class="example-card">
+        <p class="example-card__label">Example calculation</p>
+        <ul class="example-card__inputs" aria-label="Inputs">
+          <li class="chip">500 ml</li>
+          <li class="chip">4 hours</li>
+          <li class="chip">20 drops/ml</li>
+        </ul>
+        <dl class="example-card__results">
+          <div><dt>Flow rate</dt><dd>125<small>ml/hour</small></dd></div>
+          <div class="is-key"><dt>Drip rate</dt><dd>42<small>drops/min</small></dd></div>
+          <div><dt>Interval</dt><dd>1.44<small>seconds</small></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="features-h">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Features</span>
+      <h2 id="features-h">One focused tool, built around the calculation</h2>
+      <p class="lead">IV Flow turns a volume, a duration and a tubing drop factor into the numbers you need, and shows what that rate looks like.</p>
+    </div>
+    <div class="grid grid--3">
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.2h.01M12 18.2h.01"/></svg></span>IV drip rate calculation</h3><p>Flow rate in ml/hour, drip rate in drops/minute and the interval between drops, worked out at full precision and rounded only for display.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7" cy="8" r="2.2"/><circle cx="16.5" cy="7" r="3.4"/><circle cx="10" cy="17" r="4"/></svg></span>Common tubing drop factors</h3><p>Presets for 10, 15, 20 and 60 drops/ml, plus up to 20 custom drop factors for the administration sets you use.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3s6.5 6.4 6.5 11A6.5 6.5 0 0 1 5.5 14C5.5 9.4 12 3 12 3z"/></svg></span>Visual drip simulation</h3><p>An animated drip chamber that drops at the calculated interval, so you can see what the rate looks like before you count it.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M4.5 8v8M2 10.5v3M19.5 8v8M22 10.5v3"/></svg></span>Synchronized vibration</h3><p>One short pulse for every simulated drop. On by default, and it follows your phone's touch-vibration setting.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6.5 9H3.5v6h3L11 19z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg></span>Optional drop sound</h3><p>A soft water-drop sound for each simulated drop. Off by default, and it follows the media volume.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 2.5h5"/></svg></span>Stopwatch and countdown</h3><p>A digital timer with laps, and a countdown that alerts you when the app is in the background.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9a6 6 0 0 1 12 0c0 6.5 2.5 8 2.5 8h-17S6 15.5 6 9z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg></span>Infusion Manager</h3><p>Plan several infusions at once and get reminders 5, 3 and 1 minute before each planned end, and at the end. It tracks planned time only.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4.5l3 1.8"/></svg></span>History and themes</h3><p>Your 200 most recent calculations are kept on the device. Dark, light and system themes, with a simple, focused interface.</p></article>
+      <article class="card feature"><h3><span class="badge"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>Works offline</h3><p>The Android app asks for no internet permission, needs no account and has no analytics. Settings and history stay on your phone.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">How it works</span>
+      <h2 id="how-h">From an order to a drip rate in three steps</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Enter the infusion volume</h3><p>Type the total volume in millilitres, for example 500 ml.</p></li>
+      <li><h3>Set the duration and drop factor</h3><p>Enter the planned duration in hours and minutes, and select the drop factor printed on the tubing package.</p></li>
+      <li><h3>Calculate and review</h3><p>Read the flow rate, the drops per minute and the interval between drops, then check them against the tubing and your orders.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="try-h" id="try">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Try it now</span>
+      <h2 id="try-h">Online IV drip rate calculator</h2>
+      <p class="lead">The same formulas as the app, running in your browser. Nothing you enter leaves this page. For the full page with guidance, see the <a href="/calculator/">dedicated calculator</a>.</p>
+    </div>
+    
+<div class="calc-layout">
+  <section class="card" aria-labelledby="calc-heading">
+    <h2 id="calc-heading" class="visually-hidden">Enter the infusion details</h2>
+    <form id="calc-form" novalidate autocomplete="off">
+      <div class="field" data-field="volume">
+        <label for="calc-volume">Total volume</label>
+        <div class="input-wrap">
+          <input id="calc-volume" name="volume" type="text" inputmode="decimal" enterkeyhint="next" placeholder="500" aria-describedby="calc-volume-hint calc-volume-error">
+          <span class="unit" aria-hidden="true">ml</span>
+        </div>
+        <p class="hint" id="calc-volume-hint">Up to 10000 ml, with at most 2 decimals.</p>
+        <p class="field-error" id="calc-volume-error" hidden></p>
+      </div>
+
+      <fieldset class="field" data-field="duration">
+        <legend>Infusion duration</legend>
+        <div class="input-row">
+          <div class="input-wrap">
+            <label for="calc-hours">Hours</label>
+            <input id="calc-hours" name="hours" type="text" inputmode="numeric" enterkeyhint="next" placeholder="4" aria-describedby="calc-duration-hint calc-duration-error">
+            <span class="unit" aria-hidden="true">h</span>
+          </div>
+          <div class="input-wrap">
+            <label for="calc-minutes">Minutes</label>
+            <input id="calc-minutes" name="minutes" type="text" inputmode="numeric" enterkeyhint="done" placeholder="0" aria-describedby="calc-duration-hint calc-duration-error">
+            <span class="unit" aria-hidden="true">min</span>
+          </div>
+        </div>
+        <p class="hint" id="calc-duration-hint">Up to 168 hours. Minutes from 0 to 59. A blank field counts as 0.</p>
+        <p class="field-error" id="calc-duration-error" hidden></p>
+      </fieldset>
+
+      <fieldset class="field" data-field="drop">
+        <legend>Tubing drop factor</legend>
+        <div class="choices">
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-10" value="10">
+            <span class="choice__body"><strong>10 <span>drops/ml</span></strong><small>Macrodrip. Large drops: 10 make 1 ml.</small></span>
+          </label>
+        </div>
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-15" value="15">
+            <span class="choice__body"><strong>15 <span>drops/ml</span></strong><small>Macrodrip. 15 drops make 1 ml.</small></span>
+          </label>
+        </div>
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-20" value="20">
+            <span class="choice__body"><strong>20 <span>drops/ml</span></strong><small>Macrodrip. 20 drops make 1 ml.</small></span>
+          </label>
+        </div>
+          
+        <div class="choice">
+          <label class="choice__pick">
+            <input type="radio" name="drop" id="calc-drop-60" value="60">
+            <span class="choice__body"><strong>60 <span>drops/ml</span></strong><small>Microdrip. Very small drops: 60 make 1 ml.</small></span>
+          </label>
+        </div>
+          <div class="choice choice--custom">
+            <label class="choice__pick">
+              <input type="radio" name="drop" id="calc-drop-custom" value="custom">
+              <span class="choice__body"><strong>Custom</strong><small>Use the number printed on your set, from 1 to 100.</small></span>
+            </label>
+            <div class="choice__extra">
+              <div class="input-wrap">
+                <label class="visually-hidden" for="calc-drop-custom-value">Custom drop factor, in drops per ml</label>
+                <input id="calc-drop-custom-value" name="custom" type="text" inputmode="numeric" placeholder="e.g. 12" aria-describedby="calc-drop-error">
+                <span class="unit" aria-hidden="true">drops/ml</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="hint">The drop factor belongs to the administration set, not to the fluid. Always use the value printed on the tubing package in use.</p>
+        <p class="field-error" id="calc-drop-error" hidden></p>
+      </fieldset>
+
+      <div class="form-actions">
+        <button class="btn btn--primary" type="submit">Calculate</button>
+        <button class="btn btn--secondary" type="reset">Reset</button>
+      </div>
+      <p class="example-link"><button class="btn btn--ghost" type="button" id="calc-example">Try an example: 500 ml over 4 h at 20 drops/ml</button></p>
+    </form>
+    <noscript><p class="notice notice--warn">The calculator needs JavaScript, which is turned off in this browser. The formulas are on the <a href="/iv-drip-rate-guide/">guide page</a>, so you can work a rate out by hand.</p></noscript>
+  </section>
+
+  <section class="card results" aria-label="Results">
+    <div id="calc-results" aria-live="polite">
+      <div class="results__empty">
+        <strong>Your results will appear here</strong>
+        <p>Enter the volume, the duration and the tubing drop factor, then press Calculate.</p>
+        <p>Everything is calculated in this page. Nothing you type is sent, saved or shared.</p>
+      </div>
+    </div>
+  </section>
+</div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="app-h" id="app">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">The Android app</span>
+      <h2 id="app-h">Inside IV Flow</h2>
+      <p class="lead">Four parts of one app: calculate, watch, time and plan.</p>
+    </div>
+    <div class="showcase"><figure class="showcase__item"><div class="phone" aria-hidden="true"><div class="phone__screen"><div class="app is-calc"><div class="a-statusbar"><span>9:41</span><i></i></div><div class="a-body"><div class="a-head"><svg class="a-logo " width="44" height="44" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg44t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg44d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg44t)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg44d)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><div class="a-head__t"><b>IV Flow</b><small>Drip rate calculator</small></div><svg class="a-ic a-head__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 2.5h5"/></svg><svg class="a-ic a-head__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4.5l3 1.8"/></svg><svg class="a-ic a-head__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></div>
+      <div class="a-sec"><div class="a-label"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.2h.01M12 18.2h.01"/></svg><span>Drip rate calculator</span></div></div>
+      <div class="a-card"><div class="a-label"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3s6.5 6.4 6.5 11A6.5 6.5 0 0 1 5.5 14C5.5 9.4 12 3 12 3z"/></svg><span>Volume</span></div><div class="a-field"><b>500</b><span>ml</span></div>
+        <div class="a-presets"><span>100</span><span>250</span><span class="is-sel">500</span><span>1000</span></div></div>
+      <div class="a-card"><div class="a-label"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Duration</span></div><div class="a-two"><div class="a-field"><b>4</b><span>h</span></div><div class="a-field"><b class="is-hint">00</b><span>min</span></div></div></div>
+      <div class="a-card"><div class="a-label"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V3M12 10v6M9 16h6v5H9z"/></svg><span>Drop factor (tubing)</span></div>
+        <div class="a-notice"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg><p>Use the value printed on the tubing package. It belongs to the administration set, not to the fluid.</p></div>
+        <div class="a-tiles"><div class="a-tile"><div class="a-tile__n"><b>10</b><small>drops/ml</small></div><div class="a-tile__t"><b>Macrodrip IV tubing</b></div><svg class="a-ic a-tile__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/></svg></div><div class="a-tile"><div class="a-tile__n"><b>15</b><small>drops/ml</small></div><div class="a-tile__t"><b>Macrodrip IV tubing</b></div><svg class="a-ic a-tile__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/></svg></div><div class="a-tile is-sel"><div class="a-tile__n"><b>20</b><small>drops/ml</small></div><div class="a-tile__t"><b>Macrodrip IV tubing</b><small>e.g. tubing compatible with normal saline, glucose and Ringer lactate infusions.</small></div><svg class="a-ic a-tile__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.3 2.4 2.4 4.6-4.9"/></svg></div><div class="a-tile"><div class="a-tile__n"><b>60</b><small>drops/ml</small></div><div class="a-tile__t"><b>Microdrip IV tubing</b></div><svg class="a-ic a-tile__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/></svg></div></div></div></div><div class="a-bottom"><p class="a-sel">Selected tubing: 20 drops/ml</p><div class="a-btn a-btn--fill"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.2h.01M12 18.2h.01"/></svg><span>CALCULATE FLOW RATE</span></div></div></div></div></div><figcaption><b>Calculator</b><span>Volume, duration and the drop factor printed on the tubing.</span></figcaption></figure><figure class="showcase__item"><div class="phone" aria-hidden="true"><div class="phone__screen"><div class="app is-sim"><div class="a-statusbar"><span>9:41</span><i></i></div><div class="a-body"><div class="a-bar"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b>Drip simulation</b></div>
+      <div class="a-center"><span class="a-pill a-pill--acc"><i></i>RUNNING</span></div>
+      <div class="a-chamber"><svg class="chamber" viewBox="0 0 200 360" role="presentation" focusable="false">
+  <defs>
+    <radialGradient id="s-simulation-halo"><stop offset="0" stop-color="#13cbef" stop-opacity=".16"/><stop offset="1" stop-color="#13cbef" stop-opacity="0"/></radialGradient>
+    <linearGradient id="s-simulation-glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bfe9ff" stop-opacity=".14"/><stop offset=".5" stop-color="#bfe9ff" stop-opacity=".03"/><stop offset="1" stop-color="#bfe9ff" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="s-simulation-fluid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13cbef" stop-opacity=".55"/><stop offset="1" stop-color="#00a6cc" stop-opacity=".78"/></linearGradient>
+    <linearGradient id="s-simulation-collar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#23456b"/><stop offset=".32" stop-color="#6f8fb0"/><stop offset="1" stop-color="#23456b"/></linearGradient>
+    <linearGradient id="s-simulation-streak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="s-simulation-dg" cx=".32" cy=".35" r="1"><stop offset="0" stop-color="#e2fbff"/><stop offset=".45" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></radialGradient>
+    <clipPath id="s-simulation-clip"><path d="M46 66a16 16 0 0 1 16-16h76a16 16 0 0 1 16 16v210a40 40 0 0 1-40 40H86a40 40 0 0 1-40-40z"/></clipPath>
+  </defs>
+  <ellipse cx="100" cy="190" rx="150" ry="150" fill="url(#s-simulation-halo)"/>
+  <ellipse class="ch-shadow" cx="100" cy="330" rx="48" ry="6"/>
+  <g class="ch-tube"><rect x="95" y="0" width="10" height="34"/><rect x="95" y="332" width="10" height="28"/></g>
+  <g class="ch-collar" fill="url(#s-simulation-collar)"><rect x="84" y="24" width="32" height="14" rx="6"/><rect x="58" y="36" width="84" height="18" rx="6"/><rect x="76" y="312" width="48" height="14" rx="6"/><rect x="88" y="325" width="24" height="11" rx="6"/></g>
+  <path d="M46 66a16 16 0 0 1 16-16h76a16 16 0 0 1 16 16v210a40 40 0 0 1-40 40H86a40 40 0 0 1-40-40z" fill="url(#s-simulation-glass)"/>
+  <g clip-path="url(#s-simulation-clip)">
+    <g class="ch-fluid"><path d="M46 238Q68 236.4 100 238T154 238V316H46Z" fill="url(#s-simulation-fluid)"/><path d="M46 238Q68 236.4 100 238T154 238" fill="none" stroke="#b8f3ff" stroke-opacity=".9" stroke-width="1.8"/></g>
+    <circle class="ch-flash" cx="100" cy="238" r="26"/>
+    <ellipse class="ch-ring ch-ring--a" cx="100" cy="238" rx="53" ry="9"/>
+    <ellipse class="ch-ring ch-ring--b" cx="100" cy="238" rx="53" ry="9"/>
+    <circle class="ch-splash s1" cx="100" cy="236" r="2.4"/><circle class="ch-splash s2" cx="100" cy="236" r="2.4"/>
+    <circle class="ch-splash s3" cx="100" cy="236" r="2.4"/><circle class="ch-splash s4" cx="100" cy="236" r="2.4"/>
+  </g>
+  <path class="ch-nozzle" d="M89 54h22l-7.5 32h-7z"/>
+  <g class="ch-hang"><path d="M100 85.5C101.4 88 108 90 108 96A8 8 0 0 1 92 96C92 90 98.6 88 100 85.5Z" fill="url(#s-simulation-dg)"/><circle cx="96.6" cy="94.8" r="1.6" fill="#fff" fill-opacity=".95"/></g>
+  <g class="ch-fall"><path d="M100 85.5C101.4 88 108 90 108 96A8 8 0 0 1 92 96C92 90 98.6 88 100 85.5Z" fill="url(#s-simulation-dg)"/><circle cx="96.6" cy="94.8" r="1.6" fill="#fff" fill-opacity=".95"/></g>
+  <rect x="54" y="66" width="9" height="226" rx="4.5" fill="url(#s-simulation-streak)"/>
+  <rect x="67" y="82" width="3" height="158" rx="1.5" fill="url(#s-simulation-streak)" opacity=".55"/>
+  <rect x="141" y="72" width="4" height="214" rx="2" fill="url(#s-simulation-streak)" opacity=".7"/>
+  <path class="ch-edge" d="M46 66a16 16 0 0 1 16-16h76a16 16 0 0 1 16 16v210a40 40 0 0 1-40 40H86a40 40 0 0 1-40-40z"/>
+</svg></div>
+      <div class="a-card a-read"><div><b class="is-acc">42</b><small>drops/min</small></div><div><b>1.44 s</b><small>between drops</small></div><div><b>20</b><small>tubing drops/ml</small></div></div>
+      <p class="a-count"><b>Simulated drops: 17</b><small>On-screen count only. Not a measure of infused volume.</small></p>
+      <div class="a-chips a-chips--c"><span class="a-chip is-on"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M4.5 8v8M2 10.5v3M19.5 8v8M22 10.5v3"/></svg>Vibration on</span><span class="a-chip"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6.5 9H3.5v6h3L11 19z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>Sound off</span></div></div><div class="a-bottom"><div class="a-row"><div class="a-btn a-btn--fill"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14"/></svg><span>PAUSE</span></div></div><div class="a-row a-row--2"><div class="a-btn a-btn--out"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg><span>STOP</span></div><div class="a-btn a-btn--out"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.4-5.7L20 8.5"/><path d="M20 4v4.5h-4.5"/></svg><span>RESET</span></div></div><div class="a-notice a-notice--warn"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.3 4 2.3 18a2 2 0 0 0 1.7 3h16a2 2 0 0 0 1.7-3L13.7 4a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.2M12 17.2h.01"/></svg><p>Simulation only. It does not measure or control a real infusion.</p></div></div></div></div></div><figcaption><b>Drip simulation</b><span>An animated drip chamber that drops at the calculated interval.</span></figcaption></figure><figure class="showcase__item"><div class="phone" aria-hidden="true"><div class="phone__screen"><div class="app is-timer"><div class="a-statusbar"><span>9:41</span><i></i></div><div class="a-body"><div class="a-bar"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b>Digital timer</b><svg class="a-ic a-bar__i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></div>
+      <div class="a-seg"><span class="is-sel">Stopwatch</span><span>Countdown</span></div>
+      <div class="a-center"><span class="a-pill a-pill--acc"><i></i>RUNNING</span></div>
+      <div class="a-dial"><svg viewBox="0 0 270 270" aria-hidden="true" focusable="false"><circle cx="135" cy="135" r="126" class="d-fill"/><circle cx="135" cy="135" r="126" class="d-track"/><circle cx="135" cy="135" r="126" class="d-lit" stroke-dasharray="554.2 791.7" transform="rotate(-90 135 135)"/></svg><div><b>03:42</b><span>.18</span></div></div>
+      <div class="a-chips a-chips--c"><span class="a-chip"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M4.5 8v8M2 10.5v3M19.5 8v8M22 10.5v3"/></svg>Vibration off</span><span class="a-chip"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6.5 9H3.5v6h3L11 19z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>Sound off</span><span class="a-chip is-on"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 2.5h5"/></svg>Milliseconds on</span></div>
+      <div class="a-laps"><div class="a-lap a-lap--h"><span>LAP</span><span>LAP TIME</span><span>TOTAL</span></div><div class="a-lap"><span>2</span><span>01:21</span><b>03:42</b></div><div class="a-lap"><span>1</span><span>02:21</span><b>02:21</b></div></div></div><div class="a-bottom"><div class="a-row a-row--2"><div class="a-btn a-btn--fill"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14"/></svg><span>PAUSE</span></div><div class="a-btn a-btn--out"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 2.5h5"/></svg><span>LAP</span></div></div></div></div></div></div><figcaption><b>Digital timer</b><span>Stopwatch with laps, and a countdown that alerts in the background.</span></figcaption></figure><figure class="showcase__item"><div class="phone" aria-hidden="true"><div class="phone__screen"><div class="app is-mgr"><div class="a-statusbar"><span>9:41</span><i></i></div><div class="a-body"><div class="a-bar"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b>Infusion Manager</b></div>
+      <p class="a-count2">3 active planned infusions</p>
+      <div class="a-btn a-btn--fill"><svg class="a-ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span>ADD NEW INFUSION</span></div>
+      <div class="a-card a-inf"><div class="a-inf__top"><b>Bed 4</b><span class="a-pill a-pill--acc"><i></i>ACTIVE</span></div><div class="a-inf__time"><span class="">01:12:30</span><small>left · ends 15:40</small></div><div class="a-bar8"><i class="p70 t-acc"></i></div><div class="a-inf__rate"><small>500 ml  ·  125 ml/h  ·  42 drops/min</small><svg class="a-ic a-inf__c" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></div></div>
+      <div class="a-card a-inf"><div class="a-inf__top"><b>Bed 7</b><span class="a-pill a-pill--acc"><i></i>ACTIVE</span></div><div class="a-inf__time"><span class="">00:03:00</span><small>left · ends 14:31</small></div><div class="a-bar8"><i class="p95 t-acc"></i></div><div class="a-inf__rate"><small>1000 ml  ·  250 ml/h  ·  83 drops/min</small><svg class="a-ic a-inf__c" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></div></div>
+      <div class="a-card a-inf a-card--hi is-bad"><div class="a-inf__top"><b>Bed 2</b><span class="a-pill a-pill--bad"><i></i>PLANNED DURATION ELAPSED</span></div><div class="a-inf__time"><span class="is-bad">00:00:00</span><small>planned end was 14:25</small></div><div class="a-bar8"><i class="p100 t-bad"></i></div><div class="a-inf__rate"><small>250 ml  ·  125 ml/h  ·  42 drops/min</small><svg class="a-ic a-inf__c" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></div><p class="a-warn">Check the infusion and update its status.</p></div></div></div></div></div><figcaption><b>Infusion Manager</b><span>Several planned infusions at once, with reminders before each planned end.</span></figcaption></figure></div>
+    <div class="cta-row"><span class="btn btn--pending"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg> Google Play: coming soon</span></div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="safety-h">
+  <div class="wrap">
+    <div class="safety">
+      <div>
+        <h2 id="safety-h"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.3 4 2.3 18a2 2 0 0 0 1.7 3h16a2 2 0 0 0 1.7-3L13.7 4a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.2M12 17.2h.01"/></svg> Calculation assistance, not a medical device</h2>
+        <p class="lead">IV Flow helps you calculate infusion rates and shows an educational simulation. It does not look at the patient, the tubing or the bag.</p>
+        <p><a href="/medical-disclaimer/">Read the full medical disclaimer</a></p>
+      </div>
+      <ul>
+        <li>It does not measure, monitor or control a real infusion, and it cannot replace an infusion pump.</li>
+        <li>Simulated drops, sound and vibration do not represent fluid delivered to a patient.</li>
+        <li>The drop factor belongs to the tubing, not the fluid. Check the package every time.</li>
+        <li>A qualified healthcare professional must check every calculated rate. Protocols and orders come first.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="download" aria-labelledby="final-h">
+  <div class="wrap">
+    <div class="final-cta">
+      <h2 id="final-h">Calculate Your IV Drip Rate</h2>
+      <p class="lead">Use the calculator in your browser now, or take IV Flow with you on Android.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/calculator/">Calculate Now</a>
+        <span class="btn btn--pending"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg> Google Play: coming soon</span>
+      </div>
+      <p class="pending-note">IV Flow is an Android app. The Google Play link will appear here once the listing is live. The online calculator works in the meantime.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><svg class="a-logo is-foot" width="38" height="38" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg38xt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16335a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="lg38xd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be6ff"/><stop offset=".5" stop-color="#13cbef"/><stop offset="1" stop-color="#00a6cc"/></linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#lg38xt)"/>
+  <rect x="1" y="1" width="98" height="98" rx="27" fill="none" stroke="#13cbef" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M50 17C57 29 75 45 75 60C75 74 64 84 50 84C36 84 25 74 25 60C25 45 43 29 50 17Z" fill="url(#lg38xd)"/>
+  <path d="M30 62C38 52 44 54 50 61C56 68 62 70 70 60" fill="none" stroke="#071426" stroke-width="6" stroke-linecap="round"/>
+</svg><span class="brand__text"><b>IV</b> Flow</span></a>
+        <p>An IV drip rate calculator and visual drip simulation for Android.</p>
+        <span class="btn btn--pending btn--small"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg> Google Play: coming soon</span>
+      </div>
+      <div><h2>Tools</h2><ul><li><a href="/calculator/">IV drip rate calculator</a></li><li><a href="/iv-drip-rate-guide/">IV drip rate guide</a></li></ul></div><div><h2>IV Flow</h2><ul><li><a href="/about/">About IV Flow</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></div><div><h2>Legal</h2><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/medical-disclaimer/">Medical Disclaimer</a></li><li><a href="/terms/">Terms of Use</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>IV Flow is a calculation aid and educational simulation.</strong> It does not measure, monitor or control a real infusion and cannot replace an infusion pump or a clinical assessment. Verify the tubing drop factor and have every result checked by a qualified healthcare professional. <a href="/medical-disclaimer/">Medical disclaimer</a></p>
+      <p>&copy; 2026 IV Flow. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

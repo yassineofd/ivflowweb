@@ -1,0 +1,12 @@
+{
+  "name": "iv-flow-website",
+  "private": true,
+  "type": "module",
+  "description": "Static website for IV Flow. No dependencies.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node --test test/calc.test.mjs && node test/check-site.mjs",
+    "test:browser": "node test/browser.test.mjs",
+    "preview": "npx serve public"
+  }
+}
