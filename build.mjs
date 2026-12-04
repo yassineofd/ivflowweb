@@ -27,10 +27,14 @@ if (env.SUPPORT_EMAIL) cfg.supportEmail = env.SUPPORT_EMAIL;
 if (env.DEVELOPER_NAME) cfg.developerName = env.DEVELOPER_NAME;
 if (env.HOSTING_PROVIDER) cfg.hostingProvider = env.HOSTING_PROVIDER;
 cfg.siteUrl = cfg.siteUrl.replace(/\/+$/, '');
+// A site served from a sub-path (e.g. https://user.github.io/repo) needs every
+// root-absolute link prefixed with that path. It is derived from siteUrl.
+const BASE = new URL(cfg.siteUrl).pathname.replace(/\/+$/, '');
+const withBase = (path) => BASE + path;
 
 const SITE = cfg.siteName;
 const hasPlay = Boolean(cfg.playStoreUrl);
-const downloadHref = hasPlay ? cfg.playStoreUrl : '/#download';
+const downloadHref = hasPlay ? cfg.playStoreUrl : '/#download'; // rebased with the page links below
 const developer = cfg.developerName || 'the developer of IV Flow';
 
 const warnings = [];
@@ -478,6 +482,22 @@ for (const { meta, body } of pages) {
   if (!meta.noindex) sitemap.push(meta);
 }
 
+// Prefix root-absolute links in the generated html, css and js when the site is served from a sub-path.
+if (BASE) {
+  const rebase = (text) =>
+    text
+      .replace(/(\s(?:href|src|action)=")\/(?!\/)/g, `$1${BASE}/`)
+      .replace(/url\((["']?)\/(?!\/)/g, `url($1${BASE}/`);
+  const walk = (dir) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      const f = join(dir, e.name);
+      if (e.isDirectory()) walk(f);
+      else if (/\.(html|css|js)$/.test(e.name)) writeFileSync(f, rebase(readFileSync(f, 'utf8')));
+    }
+  };
+  walk(OUT);
+}
+
 const urlset = sitemap
   .sort((a, b) => (b.priority ?? 0.5) - (a.priority ?? 0.5))
   .map(
@@ -500,13 +520,13 @@ writeFileSync(
       name: SITE,
       short_name: SITE,
       description: 'IV drip rate calculator and visual drip simulation.',
-      start_url: '/calculator/',
+      start_url: withBase('/calculator/'),
       display: 'browser',
       background_color: THEME_COLOR,
       theme_color: THEME_COLOR,
       icons: [
-        { src: '/assets/img/icon-192.png', sizes: '192x192', type: 'image/png' },
-        { src: '/assets/img/icon-512.png', sizes: '512x512', type: 'image/png' },
+        { src: withBase('/assets/img/icon-192.png'), sizes: '192x192', type: 'image/png' },
+        { src: withBase('/assets/img/icon-512.png'), sizes: '512x512', type: 'image/png' },
       ],
     },
     null,

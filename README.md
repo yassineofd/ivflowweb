@@ -58,7 +58,7 @@ npx serve public               # or: python -m http.server -d public 8080
 Upload the contents of `public/` to any static host, **served from the root of a domain** (links are root-absolute, such as `/calculator/`). Each route is a folder with an `index.html`, which gives clean URLs without `.html` on every host.
 
 - **Cloudflare Pages / Netlify:** build command `node website/build.mjs` (or none, if you commit `public/`), publish directory `website/public`. The generated `_headers` file adds the security headers and caching.
-- **GitHub Pages:** publish `website/public` (for a project page without a custom domain, links would need a base path, so use a custom domain).
+- **GitHub Pages:** `.github/workflows/pages.yml` tests, builds and deploys `public/` on every push to `main`. In the repo go to Settings > Pages and set Source to **GitHub Actions**. The workflow sets `SITE_URL` to `https://<owner>.github.io/<repo>`, and `build.mjs` prefixes every link with the path part of `siteUrl` (e.g. `/ivflowweb`), so a project page works without a custom domain. With a custom domain, set `siteUrl` in `site.config.json` and the prefix disappears.
 - **Vercel:** set the output directory to `website/public`; add `"cleanUrls": true` in `vercel.json` if you want `/calculator` to work without the trailing slash.
 - **Apache / nginx:** serve the folder; `404.html` is the error page (`ErrorDocument 404 /404.html` / `error_page 404 /404.html;`). Copy the headers from `public/_headers` into the server config. Redirect HTTP to HTTPS.
 
